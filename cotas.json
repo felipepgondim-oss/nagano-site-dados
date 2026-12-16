@@ -1,5 +1,5 @@
 {
-  "gerado": "2026-12-16T11:00:35-03:00",
+  "gerado": "2026-12-16T12:00:40-03:00",
   "fonte": "historico das planilhas ate set/2026 + retorno diario oficial da Bluedeck (fundo e benchmark)",
   "data": "2026-12-15",
   "casa": {
@@ -24,7 +24,7 @@
       "data": "2026-12-15",
       "inicio": "2019-12-27",
       "cota": 659.4658325,
-      "pl_mm": 146.49925265,
+      "pl_mm": 146.49925266,
       "f": {
         "dia": -0.1,
         "mes": -8.77,
